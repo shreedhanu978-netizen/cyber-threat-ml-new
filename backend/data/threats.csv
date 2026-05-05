@@ -1,0 +1,301 @@
+id,name,category,weight,probability,impact_label,impact_score,description,attack_vector,cve_example,mitre_id,trend
+T001,DDoS Attack,Network,9,0.87,critical,5,Volumetric attack overwhelming network bandwidth,network,CVE-2022-26143,T-T498.002,ESCALATING
+T002,Man-in-the-Middle,Network,8,0.65,high,4,Interception of communications between parties,network,CVE-2021-34527,T-T1557,STABLE
+T003,Port Scanning,Network,4,0.92,medium,2,Systematic probing of ports to identify open services,network,,T-T1046,STABLE
+T004,Network Eavesdropping,Network,7,0.71,high,4,Passive interception of network traffic for data capture,network,CVE-2020-1472,T-T1040,STABLE
+T005,ARP Spoofing,Network,7,0.68,high,4,Malicious ARP messages linking attacker MAC to legitimate IP,network,,T-T1557.002,STABLE
+T006,DNS Poisoning,Network,8,0.62,high,4,DNS cache corruption redirecting traffic to malicious servers,network,CVE-2008-1447,T-T1584.002,STABLE
+T007,IP Spoofing,Network,7,0.74,high,4,Falsifying source IP addresses to impersonate trusted systems,network,,T-T1036,STABLE
+T008,BGP Hijacking,Network,9,0.41,critical,5,Illegitimate takeover of IP prefixes via corrupted BGP tables,network,,T-T1584,DECLINING
+T009,SSL/TLS Stripping,Network,8,0.59,high,4,Downgrading HTTPS to HTTP to intercept encrypted communications,network,,T-T1557.002,STABLE
+T010,Rogue Access Point,Network,8,0.73,high,4,Unauthorized wireless AP mimicking legitimate corporate network,wireless,CVE-2021-27853,T-T1200,INCREASING
+T011,Network Flooding,Network,7,0.81,high,3,Excessive traffic generation causing service degradation,network,,T-T498,STABLE
+T012,VLAN Hopping,Network,7,0.52,high,3,Exploiting switch misconfigs to access unauthorized VLANs,network,,T-T1599,DECLINING
+T013,Packet Injection,Network,8,0.61,high,4,Injecting forged packets into established network sessions,network,,T-T1557,STABLE
+T014,Botnet C2 Communication,Network,9,0.69,critical,5,Command and control infrastructure directing compromised hosts,network,CVE-2023-23397,T-T1071,ESCALATING
+T015,Zero-Day Network Exploit,Network,10,0.38,critical,5,Exploitation of unknown vulnerabilities in network infrastructure,network,,T-T1190,INCREASING
+T016,ICMP Flood,Network,6,0.78,medium,3,Ping flood attack consuming network resources,network,,T-T498.001,STABLE
+T017,TCP SYN Flood,Network,7,0.83,high,4,Half-open connection flood exhausting server resources,network,,T-T498.001,STABLE
+T018,UDP Amplification,Network,8,0.72,high,4,Abusing UDP services for traffic amplification attacks,network,,T-T498.003,INCREASING
+T019,HTTP Slowloris,Network,7,0.69,high,3,Slow HTTP attack holding connections to exhaust server threads,network,,T-T498.001,STABLE
+T020,DNS Amplification,Network,8,0.74,high,4,Exploiting DNS resolvers to amplify DDoS traffic,network,CVE-2023-28450,T-T498.002,INCREASING
+T021,NTP Amplification,Network,7,0.58,high,3,Abusing NTP servers for DDoS amplification,network,,T-T498.002,DECLINING
+T022,SSRF Network Attack,Network,8,0.66,high,4,Server-Side Request Forgery to access internal resources,application,CVE-2021-26084,T-T1190,INCREASING
+T023,IPv6 Tunneling Attack,Network,7,0.44,high,3,Bypassing security controls using IPv6 tunneling,network,,T-T1572,STABLE
+T024,Wireless Deauth Attack,Network,7,0.71,high,3,Forcing wireless clients to disconnect via deauth frames,wireless,,T-T1498,INCREASING
+T025,Evil Twin Attack,Network,8,0.65,high,4,Rogue AP with same SSID tricking users to connect,wireless,,T-T1557.004,INCREASING
+T026,Network Reconnaissance,Network,5,0.91,medium,2,Active scanning and enumeration of network topology,network,,T-T1595,STABLE
+T027,OSPF Route Injection,Network,8,0.34,high,4,Injecting false routing information into OSPF domains,network,,T-T1599,DECLINING
+T028,GRE Tunnel Abuse,Network,7,0.41,high,3,Misuse of GRE tunnels to bypass network security controls,network,,T-T1572,STABLE
+T029,Lateral Movement via RDP,Network,8,0.76,high,4,Using RDP to move laterally across network segments,remote,CVE-2019-0708,T-T1021.001,ESCALATING
+T030,SMB Relay Attack,Network,8,0.65,high,4,Relaying SMB authentication to gain unauthorized access,network,CVE-2017-0144,T-T1557.001,STABLE
+T031,LLMNR Poisoning,Network,7,0.72,high,3,Poisoning LLMNR/NBT-NS to capture credentials,network,,T-T1557.001,INCREASING
+T032,Pass-the-Hash,Network,9,0.68,critical,5,Authenticating with captured NTLM hashes without password,network,,T-T1550.002,ESCALATING
+T033,Kerberoasting,Network,8,0.62,high,4,Extracting Kerberos service tickets to crack offline,network,,T-T1558.003,INCREASING
+T034,Golden Ticket Attack,Network,9,0.45,critical,5,Forging Kerberos tickets for persistent domain access,network,,T-T1558.001,STABLE
+T035,Silver Ticket Attack,Network,8,0.48,high,4,Forging Kerberos service tickets for specific service access,network,,T-T1558.002,STABLE
+T036,DCSync Attack,Network,9,0.52,critical,5,Replicating DC data to extract password hashes,network,,T-T1003.006,INCREASING
+T037,Print Nightmare,Network,8,0.61,high,4,Exploiting Windows Print Spooler for privilege escalation,network,CVE-2021-34527,T-T1068,STABLE
+T038,Log4Shell Exploit,Network,9,0.55,critical,5,JNDI injection via Log4j enabling remote code execution,application,CVE-2021-44228,T-T1190,STABLE
+T039,ProxyShell Attack,Network,9,0.48,critical,5,Chained Exchange vulnerabilities enabling RCE,application,CVE-2021-34473,T-T1190,STABLE
+T040,Eternal Blue Exploit,Network,9,0.52,critical,5,SMB vulnerability allowing wormable code execution,network,CVE-2017-0144,T-T1210,STABLE
+T041,Ransomware,Malware,10,0.79,critical,5,Malicious encryption of data with extortion demand,endpoint,CVE-2023-34362,T-T1486,ESCALATING
+T042,Trojan Horse,Malware,8,0.74,high,4,Malware disguised as legitimate software,endpoint,,T-T1204,STABLE
+T043,Rootkit,Malware,9,0.55,critical,5,Stealthy malware providing persistent privileged access,endpoint,,T-T1014,STABLE
+T044,Spyware,Malware,7,0.72,high,4,Software covertly collecting user information,endpoint,,T-T1020,STABLE
+T045,Worm Propagation,Malware,9,0.65,critical,5,Self-replicating malware spreading automatically,network,CVE-2017-0145,T-T1210,ESCALATING
+T046,Fileless Malware,Malware,9,0.58,critical,5,Memory-resident malware evading file-based detection,endpoint,,T-T1059,INCREASING
+T047,Adware,Malware,4,0.88,low,1,Unwanted programs exposing additional attack surface,endpoint,,T-T1204,STABLE
+T048,Keylogger,Malware,8,0.67,high,4,Records keystrokes capturing credentials and data,endpoint,,T-T1056,STABLE
+T049,Cryptojacking,Malware,6,0.76,medium,3,Unauthorized compute use for cryptocurrency mining,endpoint,,T-T1496,INCREASING
+T050,Backdoor Installation,Malware,9,0.61,critical,5,Hidden access mechanisms for persistent unauthorized entry,endpoint,,T-T1543,STABLE
+T051,Polymorphic Malware,Malware,9,0.49,critical,5,Continuously mutating code evading signature detection,endpoint,,T-T1027,INCREASING
+T052,Dropper Malware,Malware,8,0.63,high,4,Malware designed to install additional malicious payloads,endpoint,,T-T1105,STABLE
+T053,Logic Bomb,Malware,8,0.42,high,3,Dormant code triggering malicious actions on conditions,endpoint,,T-T1543,STABLE
+T054,Mobile Malware,Malware,7,0.68,high,4,Malicious applications targeting mobile devices,mobile,,T-T1476,INCREASING
+T055,Macro Malware,Malware,7,0.71,high,3,Malware embedded in document macros,endpoint,,T-T1204,STABLE
+T056,Banking Trojan,Malware,9,0.61,critical,5,Specialized malware targeting financial credentials,endpoint,CVE-2023-29357,T-T1056,INCREASING
+T057,Botnet Malware,Malware,8,0.72,high,4,Malware enrolling devices into botnet infrastructure,endpoint,,T-T1583,INCREASING
+T058,RAT Remote Access Trojan,Malware,9,0.65,critical,5,Full remote control capability over compromised systems,endpoint,,T-T1219,ESCALATING
+T059,Loader Malware,Malware,8,0.58,high,4,Sophisticated malware loading additional payloads,endpoint,,T-T1105,INCREASING
+T060,Steganography Malware,Malware,7,0.39,high,3,Malware hidden within image or media files,endpoint,,T-T1027.003,STABLE
+T061,Firmware Malware,Malware,9,0.32,critical,5,Persistent malware embedded in device firmware,hardware,,T-T1542,STABLE
+T062,Bootkit,Malware,9,0.38,critical,5,Malware infecting MBR persisting across reinstalls,endpoint,,T-T1542.003,STABLE
+T063,Metamorphic Malware,Malware,9,0.44,critical,5,Self-rewriting malware completely changing code structure,endpoint,,T-T1027.005,INCREASING
+T064,Wiper Malware,Malware,10,0.41,critical,5,Destructive malware permanently destroying data,endpoint,CVE-2022-38028,T-T1485,ESCALATING
+T065,Stealer Malware,Malware,8,0.69,high,4,Malware specifically designed to steal stored credentials,endpoint,,T-T1555,INCREASING
+T066,Infostealer,Malware,8,0.72,high,4,Harvests system information credentials and browser data,endpoint,,T-T1005,ESCALATING
+T067,Clipper Malware,Malware,7,0.55,high,3,Replaces clipboard contents to redirect crypto transactions,endpoint,,T-T1114,INCREASING
+T068,Scareware,Malware,5,0.73,medium,2,Fake security alerts tricking users into paying for removal,endpoint,,T-T1204,STABLE
+T069,Adware Bundler,Malware,5,0.82,medium,2,Legitimate software bundled with unwanted adware,endpoint,,T-T1204,STABLE
+T070,Coin Miner,Malware,6,0.71,medium,3,Malware hijacking CPU/GPU for cryptomining operations,endpoint,,T-T1496,STABLE
+T071,Double Extortion Ransomware,Malware,10,0.68,critical,5,Ransomware combining encryption with data theft threats,endpoint,,T-T1486,ESCALATING
+T072,Ransomware-as-a-Service,Malware,9,0.74,critical,5,Criminal marketplace providing ransomware to affiliates,endpoint,,T-T1486,ESCALATING
+T073,Supply Chain Malware,Malware,10,0.48,critical,5,Malware inserted into legitimate software supply chain,supply_chain,CVE-2020-10148,T-T1195,ESCALATING
+T074,Living-off-the-Land Malware,Malware,9,0.59,critical,5,Abusing legitimate tools like PowerShell for malicious use,endpoint,,T-T1059,INCREASING
+T075,AI-Generated Malware,Malware,9,0.38,critical,5,ML-powered malware adapting to evade defenses,endpoint,,T-T1027,ESCALATING
+T076,QakBot,Malware,9,0.61,critical,5,Banking trojan used as initial access broker,endpoint,CVE-2023-21554,T-T1566,ESCALATING
+T077,Emotet,Malware,9,0.55,critical,5,Modular banking trojan also used as dropper service,endpoint,,T-T1566,INCREASING
+T078,TrickBot,Malware,9,0.52,critical,5,Banking trojan with credential harvesting modules,endpoint,,T-T1056,STABLE
+T079,IcedID,Malware,8,0.49,high,4,Banking malware with sophisticated anti-analysis features,endpoint,,T-T1566,INCREASING
+T080,AgentTesla,Malware,8,0.62,high,4,Info-stealer targeting browser credentials and keystrokes,endpoint,,T-T1056,INCREASING
+T081,Phishing Attack,Social Engineering,9,0.91,critical,5,Deceptive emails impersonating trusted entities,email,CVE-2023-23397,T-T1566,ESCALATING
+T082,Spear Phishing,Social Engineering,9,0.78,critical,5,Targeted phishing using personalized information,email,,T-T1566.001,ESCALATING
+T083,Vishing,Social Engineering,8,0.69,high,4,Voice-based social engineering over phone,voice,,T-T1566,INCREASING
+T084,Smishing,Social Engineering,7,0.73,high,3,SMS-based phishing targeting mobile device users,mobile,,T-T1566,INCREASING
+T085,Whaling Attack,Social Engineering,9,0.61,critical,5,Highly targeted spear phishing at C-suite executives,email,,T-T1566.001,STABLE
+T086,Pretexting,Social Engineering,7,0.65,high,3,Fabricated scenarios gaining access to information,social,,T-T1598,STABLE
+T087,Baiting Attack,Social Engineering,6,0.58,medium,3,Physical or digital lures enticing targets to compromise,social,,T-T1200,STABLE
+T088,Quid Pro Quo,Social Engineering,6,0.52,medium,2,Offering services in exchange for sensitive information,social,,T-T1598,STABLE
+T089,Tailgating,Social Engineering,7,0.67,high,3,Unauthorized physical access following authorized personnel,physical,,T-T1200,STABLE
+T090,Business Email Compromise,Social Engineering,9,0.74,critical,5,Email compromise conducting fraudulent financial transfers,email,,T-T1534,ESCALATING
+T091,CEO Fraud,Social Engineering,9,0.72,critical,5,Impersonation of CEO to authorize fraudulent transfers,email,,T-T1534,ESCALATING
+T092,Invoice Fraud,Social Engineering,8,0.76,high,4,Fake invoices manipulating payment to attacker accounts,email,,T-T1534,INCREASING
+T093,Tech Support Scam,Social Engineering,6,0.71,medium,3,Fake tech support gaining remote access to systems,social,,T-T1598,STABLE
+T094,Romance Scam,Social Engineering,6,0.64,medium,2,Building false relationships to extract money or data,social,,T-T1598,INCREASING
+T095,Job Offer Phishing,Social Engineering,7,0.68,high,3,Fake job offers delivering malware via attachments,email,,T-T1566,INCREASING
+T096,Brand Impersonation,Social Engineering,7,0.79,high,3,Spoofing trusted brands to harvest credentials,email,,T-T1566,ESCALATING
+T097,Clone Phishing,Social Engineering,8,0.71,high,4,Cloning legitimate emails with malicious payloads,email,,T-T1566.003,STABLE
+T098,Deepfake Audio Vishing,Social Engineering,8,0.45,high,4,AI-generated voice cloning for executive fraud,voice,,T-T1598,ESCALATING
+T099,QR Code Phishing,Social Engineering,7,0.68,high,3,Malicious QR codes redirecting to phishing sites,mobile,,T-T1566,ESCALATING
+T100,Adversarial AI Prompt Injection,Social Engineering,8,0.42,high,4,Injecting malicious instructions into AI systems,application,,T-T1598,ESCALATING
+T101,SQL Injection,Web Application,9,0.82,critical,5,Malicious SQL queries manipulating database operations,application,CVE-2023-42793,T-T1190,ESCALATING
+T102,Cross-Site Scripting XSS,Web Application,8,0.85,high,4,Injection of malicious scripts into viewed pages,application,,T-T1189,STABLE
+T103,CSRF Attack,Web Application,7,0.71,high,3,Tricks authenticated users into submitting malicious requests,application,,T-T1189,STABLE
+T104,Broken Authentication,Web Application,9,0.76,critical,5,Authentication mechanism flaws enabling unauthorized access,application,CVE-2022-40684,T-T1078,INCREASING
+T105,Insecure Direct Object Reference,Web Application,7,0.68,high,3,Unauthorized access to objects via direct references,application,,T-T1190,STABLE
+T106,Security Misconfiguration,Web Application,8,0.88,high,4,Improperly configured settings exposing vulnerabilities,application,CVE-2023-44487,T-T1190,ESCALATING
+T107,XXE Injection,Web Application,8,0.61,high,4,XML External Entity attacks reading local files,application,,T-T1190,STABLE
+T108,Insecure Deserialization,Web Application,8,0.55,high,4,Malicious deserialization leading to remote code execution,application,,T-T1190,STABLE
+T109,Server-Side Request Forgery,Web Application,8,0.62,high,4,Forcing server to make internal resource requests,application,CVE-2021-26084,T-T1190,INCREASING
+T110,API Abuse,Web Application,8,0.79,high,4,Exploitation of API vulnerabilities for unauthorized access,application,,T-T1190,ESCALATING
+T111,Path Traversal,Web Application,7,0.69,high,3,Directory traversal accessing files outside web root,application,,T-T1083,STABLE
+T112,Command Injection,Web Application,9,0.58,critical,5,Injecting OS commands through vulnerable input fields,application,,T-T1059,STABLE
+T113,LDAP Injection,Web Application,7,0.49,high,3,Manipulating LDAP queries for unauthorized access,application,,T-T1190,STABLE
+T114,HTTP Response Splitting,Web Application,7,0.45,high,3,Injecting headers to split HTTP responses,application,,T-T1189,DECLINING
+T115,Web Cache Poisoning,Web Application,8,0.52,high,4,Poisoning web cache to serve malicious content,application,,T-T1189,INCREASING
+T116,OAuth Token Theft,Web Application,8,0.64,high,4,Stealing OAuth tokens for unauthorized API access,application,,T-T1550.001,INCREASING
+T117,JWT Manipulation,Web Application,7,0.58,high,3,Forging or manipulating JSON Web Tokens,application,,T-T1550,INCREASING
+T118,GraphQL Introspection Abuse,Web Application,6,0.61,medium,3,Exploiting GraphQL introspection to map schema,application,,T-T1595,INCREASING
+T119,Prototype Pollution,Web Application,7,0.48,high,3,Modifying JavaScript prototypes to execute malicious code,application,,T-T1190,INCREASING
+T120,Template Injection SSTI,Web Application,8,0.55,high,4,Server-side template injection enabling code execution,application,,T-T1190,INCREASING
+T121,Mass Assignment,Web Application,7,0.61,high,3,Exploiting mass assignment to modify unintended properties,application,,T-T1190,STABLE
+T122,Business Logic Bypass,Web Application,8,0.68,high,4,Abusing application logic for unauthorized operations,application,,T-T1190,INCREASING
+T123,Clickjacking,Web Application,6,0.72,medium,2,Tricking users into clicking hidden malicious elements,application,,T-T1189,STABLE
+T124,Open Redirect,Web Application,6,0.71,medium,2,Redirecting users to malicious sites via vulnerable params,application,,T-T1189,STABLE
+T125,Subdomain Takeover,Web Application,7,0.59,high,3,Taking over abandoned subdomains to host malicious content,application,,T-T1584,INCREASING
+T126,Web Scraping Attack,Web Application,5,0.82,medium,2,Automated extraction of application data at scale,application,,T-T1119,STABLE
+T127,Broken Object Level Auth,Web Application,8,0.72,high,4,Missing authorization on object access in APIs,application,,T-T1190,ESCALATING
+T128,Excessive Data Exposure,Web Application,7,0.68,high,3,APIs returning more data than required by client,application,,T-T1119,STABLE
+T129,HTTP/2 Rapid Reset,Web Application,8,0.61,high,4,Exploiting HTTP/2 stream reset for DDoS amplification,application,CVE-2023-44487,T-T1498,ESCALATING
+T130,Dependency Confusion,Web Application,8,0.52,high,4,Hijacking package namespaces in public repositories,supply_chain,,T-T1195.001,INCREASING
+T131,Malicious Insider,Insider Threat,9,0.48,critical,5,Intentional malicious actions by authorized personnel,insider,,T-T1078,STABLE
+T132,Negligent Insider,Insider Threat,7,0.83,high,3,Unintentional security violations by careless employees,insider,,T-T1078,STABLE
+T133,Data Exfiltration Insider,Insider Threat,9,0.52,critical,5,Deliberate theft of sensitive data by malicious insider,insider,,T-T1041,STABLE
+T134,Privilege Abuse,Insider Threat,8,0.61,high,4,Misuse of elevated access rights beyond job requirements,insider,,T-T1078,STABLE
+T135,Insider Credential Theft,Insider Threat,8,0.57,high,4,Internal theft of colleague credentials,insider,,T-T1078,STABLE
+T136,System Sabotage,Insider Threat,9,0.34,critical,5,Deliberate destruction or disruption of critical systems,insider,,T-T1485,STABLE
+T137,Unauthorized Data Access,Insider Threat,8,0.67,high,4,Accessing data outside authorized role or need-to-know,insider,,T-T1078,STABLE
+T138,Shadow IT,Insider Threat,6,0.79,medium,3,Use of unauthorized applications and cloud services,insider,,T-T1078,INCREASING
+T139,IP Theft,Insider Threat,9,0.45,critical,5,Theft of proprietary information and trade secrets,insider,,T-T1083,STABLE
+T140,Vendor Contractor Threat,Insider Threat,8,0.58,high,4,Security risks from third-party contractors,insider,,T-T1199,STABLE
+T141,Disgruntled Employee,Insider Threat,9,0.39,critical,5,Sabotage by recently terminated or unhappy employee,insider,,T-T1485,STABLE
+T142,Ghost Account Abuse,Insider Threat,8,0.44,high,4,Exploitation of inactive user accounts by insiders,insider,,T-T1078,STABLE
+T143,Unauthorized Recording,Insider Threat,6,0.52,medium,3,Recording sensitive meetings or screens covertly,insider,,T-T1119,STABLE
+T144,Email Forwarding Abuse,Insider Threat,7,0.58,high,3,Setting up auto-forward rules to exfiltrate emails,insider,,T-T1114,INCREASING
+T145,Printer Data Theft,Insider Threat,6,0.48,medium,3,Extracting data from networked printer/scanner devices,insider,,T-T1119,STABLE
+T146,Cloud Sync Abuse,Insider Threat,7,0.62,high,3,Syncing sensitive files to personal cloud storage,insider,,T-T1567,INCREASING
+T147,Watering Hole Insider,Insider Threat,7,0.41,high,3,Internal resource compromise targeting specific users,insider,,T-T1189,STABLE
+T148,Insider Ransomware Deployment,Insider Threat,9,0.29,critical,5,Insider deliberately deploying ransomware for extortion,insider,,T-T1486,STABLE
+T149,Financial Fraud Insider,Insider Threat,8,0.45,high,4,Using system access for financial fraud or embezzlement,insider,,T-T1565,STABLE
+T150,Competitive Intelligence Theft,Insider Threat,8,0.42,high,4,Stealing strategy or product plans for competitors,insider,,T-T1083,STABLE
+T151,Cloud Misconfiguration,Cloud Security,8,0.88,high,4,Improperly configured cloud resources exposing data,cloud,CVE-2022-47966,T-T1578,ESCALATING
+T152,Insecure Cloud API,Cloud Security,8,0.81,high,4,Poorly secured cloud APIs enabling unauthorized access,cloud,,T-T1190,INCREASING
+T153,Cloud Account Hijacking,Cloud Security,9,0.72,critical,5,Compromise of cloud provider accounts via credential theft,cloud,,T-T1078,ESCALATING
+T154,Cloud Data Breach,Cloud Security,9,0.65,critical,5,Unauthorized access to data stored in cloud environments,cloud,,T-T1530,ESCALATING
+T155,Insufficient Cloud IAM,Cloud Security,8,0.79,high,4,Overly permissive identity management in cloud,cloud,,T-T1098,INCREASING
+T156,Shared Technology Vulnerability,Cloud Security,7,0.58,high,3,Multi-tenant vulnerabilities in shared infrastructure,cloud,,T-T1610,STABLE
+T157,Cloud Storage Exposure,Cloud Security,8,0.84,high,4,Publicly accessible cloud storage exposing sensitive data,cloud,CVE-2023-20887,T-T1530,ESCALATING
+T158,Serverless Function Attack,Cloud Security,7,0.54,high,3,Exploitation of vulnerabilities in serverless computing,cloud,,T-T1648,INCREASING
+T159,Container Escape,Cloud Security,8,0.47,high,4,Breaking container isolation to access host system,cloud,CVE-2022-0185,T-T1610,INCREASING
+T160,Cloud Ransomware,Cloud Security,9,0.61,critical,5,Ransomware targeting cloud workloads and storage,cloud,,T-T1486,ESCALATING
+T161,S3 Bucket Enumeration,Cloud Security,7,0.78,high,3,Discovery and enumeration of exposed S3 buckets,cloud,,T-T1619,ESCALATING
+T162,IAM Privilege Escalation,Cloud Security,9,0.62,critical,5,Escalating privileges in cloud IAM environment,cloud,,T-T1098,INCREASING
+T163,Cloud Metadata Theft,Cloud Security,8,0.68,high,4,Stealing cloud instance metadata for credential extraction,cloud,CVE-2021-21975,T-T1552.005,INCREASING
+T164,Kubernetes Attack,Cloud Security,8,0.61,high,4,Attacks targeting Kubernetes orchestration misconfigs,cloud,CVE-2022-0185,T-T1610,INCREASING
+T165,Docker Daemon Exposure,Cloud Security,8,0.55,high,4,Exposed Docker API allowing container manipulation,cloud,,T-T1610,INCREASING
+T166,Cloud Cryptojacking,Cloud Security,7,0.72,high,3,Hijacking cloud resources for cryptocurrency mining,cloud,,T-T1496,INCREASING
+T167,Snapshot AMI Theft,Cloud Security,7,0.48,high,3,Copying cloud snapshots to extract sensitive data,cloud,,T-T1530,STABLE
+T168,VPC Peering Abuse,Cloud Security,7,0.41,high,3,Exploiting VPC peering for unauthorized network access,cloud,,T-T1599,STABLE
+T169,Lambda Function Injection,Cloud Security,7,0.49,high,3,Injecting malicious code into Lambda functions,cloud,,T-T1648,INCREASING
+T170,Cloud Log Tampering,Cloud Security,8,0.45,high,4,Disabling or modifying cloud audit logs to hide activity,cloud,,T-T1562,STABLE
+T171,SW Supply Chain Attack,Supply Chain,10,0.52,critical,5,Compromise of software build pipeline or dependencies,supply_chain,CVE-2020-10148,T-T1195,ESCALATING
+T172,Third-Party Compromise,Supply Chain,9,0.63,critical,5,Attack via compromised vendor or partner ecosystem,supply_chain,,T-T1199,ESCALATING
+T173,Hardware Tampering,Supply Chain,8,0.31,high,4,Physical modification of hardware during manufacturing,hardware,,T-T1195.003,STABLE
+T174,Malicious SW Updates,Supply Chain,9,0.47,critical,5,Malware distribution through legitimate update channels,supply_chain,CVE-2020-10148,T-T1195.002,ESCALATING
+T175,Open Source Vulnerability,Supply Chain,7,0.76,high,3,Security flaws in open source components,supply_chain,CVE-2021-44228,T-T1195.001,INCREASING
+T176,SolarWinds-style Attack,Supply Chain,10,0.35,critical,5,Nation-state supply chain compromise at massive scale,supply_chain,CVE-2020-10148,T-T1195,ESCALATING
+T177,Typosquatting Package,Supply Chain,7,0.65,high,3,Fake packages with names similar to legitimate ones,supply_chain,,T-T1195.001,INCREASING
+T178,CI/CD Pipeline Compromise,Supply Chain,9,0.52,critical,5,Injecting malicious code into build/deploy pipelines,supply_chain,,T-T1195.002,ESCALATING
+T179,NPM PyPI Hijacking,Supply Chain,8,0.58,high,4,Takeover of popular package repository accounts,supply_chain,,T-T1195.001,INCREASING
+T180,Counterfeit Hardware,Supply Chain,8,0.27,high,4,Fake hardware components with hidden backdoors,hardware,,T-T1195.003,STABLE
+T181,Third-Party Code Injection,Supply Chain,8,0.55,high,4,Malicious code inserted into third-party libraries,supply_chain,,T-T1195.001,INCREASING
+T182,Vendor Credential Compromise,Supply Chain,9,0.61,critical,5,Stealing vendor credentials to access customer systems,supply_chain,,T-T1199,INCREASING
+T183,SBOM Manipulation,Supply Chain,7,0.39,high,3,Tampering with software bill of materials records,supply_chain,,T-T1195,STABLE
+T184,Malicious Browser Extension,Supply Chain,7,0.68,high,3,Compromised browser extensions stealing data,application,,T-T1176,INCREASING
+T185,SDK Backdoor,Supply Chain,9,0.42,critical,5,Backdoor inserted into widely-used SDK,supply_chain,,T-T1195.001,INCREASING
+T186,Compromised Certificate Authority,Supply Chain,9,0.29,critical,5,CA compromise enabling forged SSL certificates,supply_chain,,T-T1588.004,STABLE
+T187,Package Dependency Hijack,Supply Chain,8,0.51,high,4,Inserting malicious code in transitive dependencies,supply_chain,,T-T1195.001,INCREASING
+T188,Repo Squatting,Supply Chain,6,0.58,medium,3,Registering abandoned repository names for attacks,supply_chain,,T-T1584,INCREASING
+T189,Open Source Maintainer Attack,Supply Chain,8,0.44,high,4,Gaining maintainer access to inject malicious updates,supply_chain,,T-T1195.001,STABLE
+T190,Signing Key Compromise,Supply Chain,9,0.33,critical,5,Stealing code signing keys to sign malicious software,supply_chain,,T-T1588.003,STABLE
+T191,Unauthorized Physical Access,Physical,8,0.41,high,4,Gaining unauthorized physical access to facilities,physical,,T-T1200,STABLE
+T192,Device Theft,Physical,7,0.63,high,3,Physical theft of endpoint devices with sensitive data,physical,,T-T1200,STABLE
+T193,Dumpster Diving,Physical,5,0.55,medium,2,Searching discarded materials for sensitive information,physical,,T-T1200,STABLE
+T194,Shoulder Surfing,Physical,5,0.68,medium,2,Visual observation of screens to capture data,physical,,T-T1200,STABLE
+T195,Hardware Keylogger Physical,Physical,7,0.39,high,3,Physical keylogging device attached to hardware,physical,,T-T1200,STABLE
+T196,USB Drop Attack,Physical,7,0.55,high,3,Leaving infected USB drives for targets to pick up,physical,,T-T1091,STABLE
+T197,SCADA ICS Attack,Physical,10,0.41,critical,5,Attacks targeting industrial control systems,ics,CVE-2022-34152,T-T0853,ESCALATING
+T198,PLC Manipulation,Physical,9,0.38,critical,5,Reprogramming PLCs to cause physical process disruption,ics,,T-T0836,STABLE
+T199,Operational Technology Attack,Physical,9,0.44,critical,5,Attacks targeting OT networks and industrial devices,ics,,T-T0801,ESCALATING
+T200,Air-Gap Bypass,Physical,9,0.28,critical,5,Covert channels bypassing air-gapped network isolation,hardware,,T-T1052,STABLE
+T201,ATM Jackpotting,Physical,8,0.48,high,4,Malware causing ATMs to dispense cash,physical,,T-T1204,STABLE
+T202,Skimming Attack,Physical,7,0.61,high,3,Card skimmer devices capturing payment card data,physical,,T-T1056,STABLE
+T203,RFID Cloning,Physical,6,0.52,medium,3,Cloning RFID access cards for unauthorized entry,physical,,T-T1200,STABLE
+T204,Electromagnetic Attack,Physical,7,0.29,high,3,EM interference disrupting or eavesdropping on devices,hardware,,T-T1200,STABLE
+T205,Cold Boot Attack,Physical,8,0.31,high,4,Extracting encryption keys from cold RAM dump,hardware,,T-T1006,STABLE
+T206,Nation-State APT,APT,10,0.42,critical,5,Long-term targeted attack by nation-state actor,apt,,T-T1595,ESCALATING
+T207,Zero-Day Exploit Chain,APT,10,0.36,critical,5,Multiple zero-days chained for maximum impact,apt,,T-T1190,ESCALATING
+T208,Watering Hole Attack,APT,8,0.55,high,4,Compromising websites visited by target users,application,,T-T1189,STABLE
+T209,LoJax UEFI Rootkit,APT,9,0.29,critical,5,Persistent UEFI rootkit surviving OS reinstallation,hardware,,T-T1542,STABLE
+T210,Triton TRISIS ICS Attack,APT,10,0.22,critical,5,Malware targeting safety instrument systems,ics,CVE-2022-34152,T-T0838,STABLE
+T211,Living-off-the-Cloud,APT,8,0.58,high,4,Using legitimate cloud services for C2 communication,cloud,,T-T1102,INCREASING
+T212,Credential Stuffing,APT,8,0.82,high,4,Automated testing of leaked credential pairs,application,,T-T1110.004,ESCALATING
+T213,Brute Force Attack,APT,6,0.88,medium,3,Systematic credential guessing at high volume,application,,T-T1110,STABLE
+T214,Password Spraying,APT,7,0.79,high,3,Testing common passwords against many accounts,application,,T-T1110.003,ESCALATING
+T215,Account Takeover,APT,8,0.74,high,4,Gaining full control of legitimate user accounts,application,,T-T1078,ESCALATING
+T216,Session Hijacking,APT,8,0.68,high,4,Stealing session tokens to impersonate authenticated users,application,,T-T1185,STABLE
+T217,Man-in-the-Browser,APT,8,0.61,high,4,Malware intercepting browser communications in-flight,application,,T-T1185,STABLE
+T218,Browser-in-the-Browser,APT,8,0.55,high,4,Fake browser windows stealing OAuth credentials,application,,T-T1185,INCREASING
+T219,Deepfake Video Attack,APT,8,0.44,high,4,AI-generated video for identity fraud and deception,social,,T-T1598,ESCALATING
+T220,AI-Powered Cyber Attack,APT,9,0.49,critical,5,ML-driven attacks adapting in real time to defenses,apt,,T-T1595,ESCALATING
+T221,Satellite Communication Jam,APT,8,0.29,high,4,Jamming satellite comms to disrupt operations,hardware,,T-T1498,STABLE
+T222,Quantum Computing Crypto Break,APT,9,0.19,critical,5,Quantum computers breaking current encryption standards,advanced,,,ESCALATING
+T223,SIM Swapping,APT,8,0.65,high,4,Fraudulently transferring victim phone number to attacker,social,,T-T1199,ESCALATING
+T224,SS7 Protocol Attack,APT,9,0.38,critical,5,Exploiting SS7 telecom protocol to intercept calls/SMS,network,,T-T1040,STABLE
+T225,DNS-over-HTTPS Tunneling,APT,7,0.52,high,3,Exfiltrating data through DoH to bypass DNS inspection,network,,T-T1048,INCREASING
+T226,Steganographic Exfiltration,APT,7,0.42,high,3,Hiding stolen data in image/video files for exfil,endpoint,,T-T1041,STABLE
+T227,Memory Scraping,APT,8,0.61,high,4,Extracting sensitive data from process memory,endpoint,,T-T1055,STABLE
+T228,DLL Hijacking,APT,8,0.68,high,4,Exploiting DLL search order for privilege escalation,endpoint,CVE-2023-21768,T-T1574.001,INCREASING
+T229,Process Hollowing,APT,9,0.59,critical,5,Replacing legitimate process code with malicious payload,endpoint,,T-T1055.012,STABLE
+T230,Token Impersonation,APT,8,0.62,high,4,Stealing Windows access tokens for privilege escalation,endpoint,,T-T1134,STABLE
+T231,APT29 Cozy Bear,APT,10,0.38,critical,5,Cozy Bear TTPs targeting government and energy sectors,apt,,T-T1566,ESCALATING
+T232,APT41 Dual-Use,APT,10,0.35,critical,5,Chinese APT combining espionage and financial crime,apt,,T-T1566,ESCALATING
+T233,Lazarus Group Attack,APT,10,0.39,critical,5,North Korean APT targeting financial and crypto sectors,apt,,T-T1486,ESCALATING
+T234,Sandworm TTPs,APT,10,0.32,critical,5,Russian GRU targeting energy and critical infrastructure,apt,,T-T1485,ESCALATING
+T235,FIN7 Financial Attack,APT,9,0.44,critical,5,FIN7 targeting retail and hospitality for financial gain,apt,,T-T1566,INCREASING
+T236,Scattered Spider,APT,9,0.48,critical,5,Social engineering combined with technical intrusion,apt,,T-T1598,ESCALATING
+T237,ALPHV BlackCat RaaS,APT,9,0.55,critical,5,Sophisticated RaaS operation with multi-extortion,apt,,T-T1486,ESCALATING
+T238,Clop Ransomware,APT,9,0.52,critical,5,Clop RaaS exploiting zero-days for mass exploitation,apt,CVE-2023-34362,T-T1486,ESCALATING
+T239,LockBit Operations,APT,9,0.58,critical,5,Most prolific ransomware group by victim count,apt,,T-T1486,ESCALATING
+T240,MuddyWater Iran,APT,8,0.41,high,4,Iranian APT targeting government and telecom sectors,apt,,T-T1566,INCREASING
+T241,5G Network Slicing Attack,Emerging,8,0.38,high,4,Exploiting 5G network slicing for tenant isolation breaks,network,,,ESCALATING
+T242,Edge Computing Attack,Emerging,7,0.44,high,3,Targeting edge nodes with limited security controls,network,,,INCREASING
+T243,ML Model Poisoning,Emerging,8,0.45,high,4,Poisoning ML training data to corrupt model outputs,application,,,ESCALATING
+T244,ML Model Inversion,Emerging,7,0.38,high,3,Reconstructing training data from ML model outputs,application,,,INCREASING
+T245,Adversarial ML Evasion,Emerging,8,0.41,high,4,Crafting inputs to fool ML-based security systems,application,,,ESCALATING
+T246,Blockchain 51 Percent Attack,Emerging,8,0.31,high,4,Majority hash rate attack on blockchain networks,application,,,STABLE
+T247,Smart Contract Exploit,Emerging,8,0.52,high,4,Exploiting vulnerabilities in blockchain smart contracts,application,,,INCREASING
+T248,NFT Phishing,Emerging,6,0.68,medium,3,Phishing targeting NFT holders for wallet drain,social,,,INCREASING
+T249,DeFi Flash Loan Attack,Emerging,8,0.49,high,4,Exploiting DeFi protocols via uncollateralized flash loans,application,,,INCREASING
+T250,API Key Exposure in Code,Emerging,7,0.81,high,3,API keys committed to public repositories,application,,T-T1552,ESCALATING
+T251,GitHub Actions Compromise,Emerging,8,0.58,high,4,Injecting malicious code into CI workflows,supply_chain,,T-T1195,INCREASING
+T252,Terraform State Exfiltration,Emerging,7,0.52,high,3,Stealing Terraform state files containing secrets,cloud,,T-T1552,INCREASING
+T253,CORS Misconfiguration Abuse,Emerging,7,0.68,high,3,Exploiting permissive CORS policies for data theft,application,,T-T1190,STABLE
+T254,GraphQL Injection,Emerging,7,0.55,high,3,Injection attacks via GraphQL queries and mutations,application,,T-T1190,INCREASING
+T255,MFA Fatigue Attack,Emerging,8,0.72,high,4,Overwhelming users with MFA prompts until they approve,social,,T-T1621,ESCALATING
+T256,Adversary-in-the-Middle AiTM,Emerging,9,0.68,critical,5,Reverse proxying to capture MFA tokens in real-time,network,,T-T1557,ESCALATING
+T257,Token Binding Bypass,Emerging,8,0.42,high,4,Bypassing token binding protections in OAuth flows,application,,T-T1550,INCREASING
+T258,QUIC Protocol Abuse,Emerging,7,0.41,high,3,Exploiting QUIC protocol to evade network inspection,network,,T-T1071,INCREASING
+T259,Harvest Now Decrypt Later,Emerging,9,0.38,critical,5,Harvesting encrypted data for future quantum decryption,advanced,,,ESCALATING
+T260,Generative AI Phishing,Emerging,8,0.72,high,4,Hyper-personalized phishing using LLMs at scale,email,,T-T1566,ESCALATING
+T261,Cloud Native Worm,Emerging,8,0.48,high,4,Self-propagating malware designed for cloud environments,cloud,,T-T1210,INCREASING
+T262,Serverless Cryptojacking,Emerging,6,0.59,medium,3,Abusing serverless platforms for cryptocurrency mining,cloud,,T-T1496,INCREASING
+T263,CDN Cache Poisoning,Emerging,7,0.51,high,3,Poisoning CDN caches to serve malicious content globally,application,,T-T1189,INCREASING
+T264,mTLS Bypass,Emerging,7,0.44,high,3,Bypassing mutual TLS authentication in service meshes,network,,T-T1557,STABLE
+T265,Service Mesh Attack,Emerging,7,0.41,high,3,Attacking Istio/Envoy service mesh configurations,cloud,,T-T1557,INCREASING
+T266,OT IT Network Convergence,Emerging,9,0.48,critical,5,Exploiting OT-IT convergence to cross security boundaries,ics,,T-T0801,ESCALATING
+T267,Industrial IoT Attack,Emerging,8,0.52,high,4,Targeting poorly secured industrial IoT devices,ics,,T-T0882,ESCALATING
+T268,Smart City Infrastructure,Emerging,8,0.39,high,4,Attacking smart city systems traffic lights power grids,ics,,,INCREASING
+T269,Healthcare Device Attack,Emerging,9,0.44,critical,5,Targeting networked medical devices for patient harm,ics,,,ESCALATING
+T270,Autonomous Vehicle Attack,Emerging,9,0.31,critical,5,Compromising autonomous vehicle software for sabotage,ics,,,ESCALATING
+T271,DNS Rebinding,Emerging,7,0.55,high,3,DNS rebinding to access internal services from browser,network,,T-T1557,STABLE
+T272,XS-Leak,Emerging,6,0.48,medium,3,Cross-site information leakage via browser side-channels,application,,T-T1189,STABLE
+T273,Spectre Meltdown,Emerging,8,0.38,high,4,CPU side-channel attacks leaking sensitive memory,hardware,CVE-2017-5754,T-T1006,STABLE
+T274,RowHammer Attack,Emerging,7,0.29,high,3,DRAM bit-flip attacks for privilege escalation,hardware,CVE-2015-0565,T-T1006,STABLE
+T275,Cache Timing Attack,Emerging,7,0.35,high,3,Extracting cryptographic keys via cache timing analysis,hardware,,T-T1006,STABLE
+T276,Power Analysis Attack,Emerging,7,0.28,high,3,Extracting secrets via power consumption analysis,hardware,,T-T1006,STABLE
+T277,Fault Injection Attack,Emerging,7,0.31,high,3,Inducing hardware faults to bypass security checks,hardware,,T-T1006,STABLE
+T278,Acoustic Cryptanalysis,Emerging,6,0.22,medium,2,Extracting keys via acoustic emanations from hardware,hardware,,,STABLE
+T279,Virtual Machine Escape,Emerging,9,0.38,critical,5,Breaking out of VM isolation to access hypervisor,cloud,CVE-2022-0185,T-T1611,STABLE
+T280,Hypervisor Attack,Emerging,9,0.32,critical,5,Directly targeting hypervisor to compromise all VMs,cloud,,T-T1610,STABLE
+T281,SD-WAN Misconfiguration,Emerging,7,0.58,high,3,Exploiting SD-WAN misconfigs for network access,network,,T-T1599,INCREASING
+T282,Zero Trust Bypass,Emerging,8,0.49,high,4,Circumventing zero trust controls via legitimate paths,network,,T-T1078,INCREASING
+T283,OAuth Device Flow Abuse,Emerging,7,0.52,high,3,Abusing OAuth device authorization flow for phishing,application,,T-T1550.001,INCREASING
+T284,Browser Sync Attack,Emerging,7,0.55,high,3,Compromising browser sync to steal synced credentials,application,,T-T1539,INCREASING
+T285,Encrypted C2 Channel,Emerging,8,0.68,high,4,Using HTTPS/DNS/DoH for covert command and control,network,,T-T1071,INCREASING
+T286,Living-off-the-Land Scripting,Emerging,8,0.72,high,4,Abusing built-in OS scripting for malicious execution,endpoint,,T-T1059,ESCALATING
+T287,BYOD Security Bypass,Emerging,7,0.71,high,3,Using personal devices to circumvent corporate controls,insider,,T-T1200,INCREASING
+T288,IoT Botnet Recruitment,Emerging,8,0.74,high,4,Compromising IoT devices for botnet infrastructure,iot,,T-T1498,ESCALATING
+T289,Printer Exploitation,Emerging,6,0.61,medium,3,Targeting network printers for persistence and data theft,network,CVE-2021-34527,T-T1210,STABLE
+T290,Wi-Fi KRACK Attack,Emerging,7,0.45,high,3,Key Reinstallation Attack breaking WPA2 encryption,wireless,CVE-2017-13077,T-T1557,STABLE
+T291,RF Signal Jamming,Emerging,7,0.38,high,3,Radio frequency jamming disrupting wireless communications,wireless,,T-T1498,STABLE
+T292,Bluetooth Attack,Emerging,6,0.55,medium,3,Exploiting Bluetooth vulnerabilities for device access,wireless,CVE-2020-0022,T-T1011,INCREASING
+T293,NFC Attack,Emerging,6,0.48,medium,3,Near-field communication attacks for card payment fraud,wireless,,T-T1011,STABLE
+T294,Teardrop Attack,Emerging,6,0.39,medium,2,Fragmented IP packets causing system crash,network,,T-T1498,DECLINING
+T295,Land Attack,Emerging,5,0.35,medium,2,Sending packets with same source/destination for DoS,network,,T-T1498,DECLINING
+T296,Smurf Attack,Emerging,6,0.42,medium,2,ICMP broadcast amplification attack,network,,T-T1498,DECLINING
+T297,Ping of Death,Emerging,5,0.32,low,1,Oversized ICMP packets causing system crash,network,CVE-1998-0034,T-T1498,DECLINING
+T298,Heap Spray Attack,Emerging,8,0.52,high,4,Filling heap memory with malicious code for exploitation,application,,T-T1203,STABLE
+T299,Format String Attack,Emerging,8,0.45,high,4,Exploiting printf-style format string vulnerabilities,application,,T-T1203,DECLINING
+T300,WebAssembly Attack,Emerging,7,0.49,high,3,Exploiting WebAssembly for memory corruption and evasion,application,,T-T1203,INCREASING

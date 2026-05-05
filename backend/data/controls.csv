@@ -1,0 +1,301 @@
+id,name,category,effectiveness,priority,description,implementation,cost_tier
+C001,Next-Gen Firewall NGFW,Network Security,0.92,P1,Advanced firewall with DPI and threat intelligence integration,technical,high
+C002,Intrusion Detection System IDS,Network Security,0.85,P1,Network-based IDS monitoring traffic for malicious patterns,technical,medium
+C003,Intrusion Prevention System IPS,Network Security,0.88,P1,Active inline IPS blocking detected threats in real-time,technical,high
+C004,DDoS Mitigation Service,Network Security,0.94,P1,Dedicated DDoS scrubbing and traffic filtering service,technical,enterprise
+C005,Network Segmentation VLAN,Network Security,0.83,P2,Logical separation of network into isolated segments,technical,medium
+C006,DNS Security DNSSEC,Network Security,0.87,P2,Cryptographic DNS response validation preventing poisoning,technical,low
+C007,SSL TLS Inspection,Network Security,0.86,P1,Deep inspection of encrypted traffic for embedded threats,technical,high
+C008,Web Application Firewall WAF,Network Security,0.89,P1,Application-layer firewall protecting web services,technical,high
+C009,VPN Zero Trust Network Access,Network Security,0.91,P1,Encrypted tunnels with Zero Trust access for remote users,technical,high
+C010,Network Traffic Analysis NTA,Network Security,0.84,P2,ML-powered anomaly detection in network flows,technical,high
+C011,Wireless Security WPA3,Network Security,0.82,P2,Enterprise wireless security with certificate-based auth,technical,medium
+C012,BGP Route Filtering RPKI,Network Security,0.88,P2,Filtering BGP announcements to prevent route hijacking,technical,medium
+C013,Anti-Spoofing BCP38,Network Security,0.85,P2,Ingress filtering preventing spoofed packet transmission,technical,low
+C014,Network Access Control NAC,Network Security,0.83,P2,Policy-based control of device network access rights,technical,high
+C015,Bandwidth Management QoS,Network Security,0.79,P3,Traffic shaping and rate limiting for flood mitigation,technical,medium
+C016,SD-WAN Security Controls,Network Security,0.82,P2,Security-integrated software-defined WAN deployment,technical,enterprise
+C017,Network Packet Broker,Network Security,0.8,P2,Aggregating and filtering traffic for security tools,technical,high
+C018,Out-of-Band Network Monitoring,Network Security,0.78,P3,Passive monitoring without inline traffic inspection,technical,medium
+C019,Network Deception Honeypots,Network Security,0.83,P2,Decoy systems detecting and distracting attackers,technical,medium
+C020,Microsegmentation,Network Security,0.89,P1,Fine-grained workload-level network segmentation,technical,enterprise
+C021,DNS Sinkholing,Network Security,0.82,P2,Redirecting malicious DNS queries to controlled servers,technical,low
+C022,Network Firewall Automation,Network Security,0.81,P2,Automated firewall rule management and optimization,technical,high
+C023,Protocol Anomaly Detection,Network Security,0.79,P3,Detecting deviations from RFC protocol specifications,technical,high
+C024,Secure DNS Resolver,Network Security,0.8,P2,Privacy-preserving DNS with filtering capabilities,technical,low
+C025,Network Time Protocol Security,Network Security,0.74,P3,Authenticated NTP preventing time-based attacks,technical,low
+C026,RADIUS Authentication Server,Network Security,0.81,P2,Centralized network authentication via RADIUS,technical,medium
+C027,Kerberos Hardening,Network Security,0.83,P2,Hardening Kerberos config against golden/silver tickets,technical,medium
+C028,LDAP Security Hardening,Network Security,0.79,P3,Securing LDAP with signing encryption and access controls,technical,medium
+C029,SMB Signing Enforcement,Network Security,0.8,P2,Mandatory SMB packet signing to prevent relay attacks,technical,low
+C030,NetBIOS LLMNR Disable,Network Security,0.78,P2,Disabling legacy protocols used for credential relay,technical,low
+C031,IPv6 Security Controls,Network Security,0.78,P3,Securing IPv6 deployment and filtering tunneling abuse,technical,medium
+C032,Wireless Intrusion Prevention WIPS,Network Security,0.83,P2,WIPS detecting and blocking rogue access points,technical,high
+C033,Network Behavior Analytics,Network Security,0.85,P2,Detecting anomalous network behavior patterns with AI,technical,enterprise
+C034,Secure Web Gateway SWG,Network Security,0.84,P1,Cloud-based proxy filtering web traffic for threats,technical,high
+C035,Email Security Gateway,Network Security,0.86,P1,Advanced email filtering with sandboxing and AI,technical,high
+C036,DMARC DKIM SPF Email Auth,Network Security,0.84,P2,Email authentication preventing spoofing and phishing,technical,low
+C037,Remote Access Security,Network Security,0.83,P2,Secure remote access with MFA and session monitoring,technical,medium
+C038,DNS Filtering,Network Security,0.81,P2,Blocking malicious domains at DNS resolution layer,technical,medium
+C039,Network Anomaly Detection,Network Security,0.82,P2,Statistical baseline deviation detection for networks,technical,high
+C040,Encrypted Traffic Analytics,Network Security,0.8,P2,Analyzing encrypted traffic metadata for threats,technical,enterprise
+C041,Endpoint Detection Response EDR,Endpoint Security,0.93,P1,Advanced endpoint protection with behavioral analytics,technical,enterprise
+C042,Anti-Malware Antivirus,Endpoint Security,0.82,P1,Signature and behavioral malware detection and removal,technical,low
+C043,Host-based IPS HIPS,Endpoint Security,0.84,P2,Host-level intrusion prevention monitoring system calls,technical,medium
+C044,Application Whitelisting,Endpoint Security,0.88,P2,Allow-listing approved executables preventing unauthorized apps,technical,medium
+C045,Full Disk Encryption FDE,Endpoint Security,0.91,P1,AES-256 encryption of all endpoint storage,technical,low
+C046,Patch Management Automated,Endpoint Security,0.87,P1,Automated vulnerability patching across all systems,technical,medium
+C047,Mobile Device Management MDM,Endpoint Security,0.85,P2,Centralized management and security for mobile devices,technical,medium
+C048,USB Removable Media Control,Endpoint Security,0.86,P2,Policy enforcement blocking unauthorized removable storage,technical,low
+C049,Browser Security Controls,Endpoint Security,0.81,P2,Browser hardening extension filtering and safe browsing,technical,low
+C050,Secure Boot UEFI,Endpoint Security,0.87,P2,Hardware-level boot verification preventing rootkit persistence,technical,low
+C051,Memory Protection Technologies,Endpoint Security,0.85,P2,ASLR DEP stack canaries preventing memory exploits,technical,low
+C052,Endpoint Encryption,Endpoint Security,0.88,P1,Comprehensive endpoint data encryption at rest and transit,technical,medium
+C053,Device Control Policy,Endpoint Security,0.8,P2,Controlling peripheral device connections and data flow,technical,low
+C054,Endpoint Firewall,Endpoint Security,0.79,P2,Host-based firewall controlling inbound/outbound traffic,technical,low
+C055,Application Sandboxing,Endpoint Security,0.84,P2,Isolating applications in secure execution environments,technical,medium
+C056,Script Execution Control,Endpoint Security,0.82,P2,Restricting PowerShell VBScript execution policies,technical,low
+C057,Kernel Patch Protection,Endpoint Security,0.83,P2,Protecting kernel from unauthorized modification,technical,medium
+C058,Hardware Security Module HSM,Endpoint Security,0.89,P2,Tamper-resistant hardware for cryptographic operations,technical,high
+C059,Trusted Platform Module TPM,Endpoint Security,0.84,P2,Hardware-based security for key storage and attestation,technical,low
+C060,Endpoint Behavior Analytics,Endpoint Security,0.87,P1,ML-based anomaly detection on endpoint behavior,technical,enterprise
+C061,Anti-Exploitation Tools,Endpoint Security,0.83,P2,Preventing common exploit techniques like heap spray,technical,medium
+C062,Secure OS Configuration,Endpoint Security,0.81,P2,CIS benchmark hardening of operating systems,procedural,low
+C063,Software Restriction Policies,Endpoint Security,0.8,P2,GPO-based restrictions on software execution,technical,low
+C064,Removable Media Encryption,Endpoint Security,0.82,P2,Mandatory encryption for any removable storage device,technical,low
+C065,Thin Client Architecture,Endpoint Security,0.79,P3,Centralized computing minimizing endpoint attack surface,technical,enterprise
+C066,Zero Trust Endpoint,Endpoint Security,0.88,P1,Continuous verification of endpoint security posture,technical,enterprise
+C067,Extended Detection Response XDR,Endpoint Security,0.91,P1,Unified threat detection across endpoint network cloud,technical,enterprise
+C068,Deceptive Endpoint Decoys,Endpoint Security,0.8,P2,Decoy files and credentials detecting insider threats,technical,medium
+C069,Hardware Root of Trust,Endpoint Security,0.84,P2,Silicon-based security anchoring device identity,technical,high
+C070,Secure Enclave,Endpoint Security,0.82,P2,Isolated execution environment for sensitive operations,technical,medium
+C071,Firmware Update Management,Endpoint Security,0.79,P3,Controlled firmware updates with integrity verification,technical,medium
+C072,BIOS UEFI Security,Endpoint Security,0.8,P2,Password protection and integrity checking of BIOS,technical,low
+C073,Anti-Tamper Controls,Endpoint Security,0.78,P3,Physical and logical tamper detection and prevention,physical,high
+C074,Supply Chain Device Verification,Endpoint Security,0.82,P2,Verifying device integrity from procurement to deployment,procedural,medium
+C075,Endpoint Configuration Baseline,Endpoint Security,0.79,P3,Maintaining and monitoring secure configuration baselines,procedural,low
+C076,Multi-Factor Authentication MFA,Identity and Access,0.95,P1,Strong authentication requiring multiple verification factors,technical,medium
+C077,Privileged Access Management PAM,Identity and Access,0.92,P1,Secure management and monitoring of privileged accounts,technical,enterprise
+C078,Identity Governance Admin IGA,Identity and Access,0.84,P2,Lifecycle management of user identities and access rights,technical,enterprise
+C079,Single Sign-On SAML,Identity and Access,0.83,P2,Federated identity management reducing credential sprawl,technical,medium
+C080,Password Management Enterprise,Identity and Access,0.78,P2,Enterprise password manager with vault and rotation,technical,medium
+C081,Role-Based Access Control RBAC,Identity and Access,0.87,P1,Granular access permissions based on job roles,technical,low
+C082,Zero Trust Architecture,Identity and Access,0.93,P1,Never-trust-always-verify security model for all access,technical,enterprise
+C083,User Entity Behavior Analytics UEBA,Identity and Access,0.89,P1,ML-based anomaly detection for insider threat identification,technical,enterprise
+C084,Just-in-Time Access JIT,Identity and Access,0.88,P2,Temporary elevated access granted only when required,technical,medium
+C085,Service Account Management,Identity and Access,0.82,P2,Governance and monitoring of non-human identity accounts,technical,medium
+C086,Attribute-Based Access Control ABAC,Identity and Access,0.84,P2,Fine-grained access control based on user attributes,technical,medium
+C087,Identity Threat Detection ITDR,Identity and Access,0.87,P1,Detecting and responding to identity-based threats,technical,enterprise
+C088,Decentralized Identity,Identity and Access,0.78,P3,Self-sovereign identity reducing centralized identity risk,technical,enterprise
+C089,Passwordless Authentication FIDO2,Identity and Access,0.86,P2,Eliminating passwords via FIDO2 biometrics passkeys,technical,medium
+C090,Continuous Authentication,Identity and Access,0.83,P2,Ongoing behavioral biometric verification of identity,technical,high
+C091,Privileged Identity Management,Identity and Access,0.88,P1,Managing lifecycle of privileged identities and credentials,technical,enterprise
+C092,Access Certification Campaigns,Identity and Access,0.79,P3,Periodic reviews of user access rights and entitlements,procedural,low
+C093,Separation of Duties SoD,Identity and Access,0.82,P2,Requiring multiple approvals for sensitive operations,procedural,low
+C094,Need-to-Know Enforcement,Identity and Access,0.8,P2,Restricting data access to essential personnel only,procedural,low
+C095,Non-Repudiation Controls,Identity and Access,0.78,P3,Digital signatures ensuring action accountability,technical,medium
+C096,Data Loss Prevention DLP,Data Protection,0.88,P1,Detection and prevention of unauthorized data transfer,technical,enterprise
+C097,Data Classification Labeling,Data Protection,0.79,P2,Automated data classification by sensitivity level,technical,medium
+C098,Encryption at Rest,Data Protection,0.91,P1,Encryption of all stored data including databases,technical,medium
+C099,Encryption in Transit TLS,Data Protection,0.92,P1,TLS mTLS encryption for all data in motion,technical,low
+C100,Database Activity Monitoring DAM,Data Protection,0.86,P2,Real-time monitoring of database queries and access,technical,high
+C101,Backup and Disaster Recovery,Data Protection,0.9,P1,Automated encrypted backups with tested recovery,technical,medium
+C102,Digital Rights Management DRM,Data Protection,0.82,P3,Access controls persisting with documents regardless of location,technical,enterprise
+C103,Data Masking Tokenization,Data Protection,0.85,P2,Replacing sensitive data with non-sensitive equivalents,technical,medium
+C104,Cloud Access Security Broker CASB,Data Protection,0.87,P2,Security enforcement point for cloud service access,technical,enterprise
+C105,Privacy Controls GDPR CCPA,Data Protection,0.76,P3,Compliance controls for data privacy regulations,procedural,medium
+C106,Database Encryption TDE,Data Protection,0.88,P1,Transparent data encryption for databases,technical,medium
+C107,Data Residency Controls,Data Protection,0.76,P3,Ensuring data stays within jurisdictional boundaries,procedural,medium
+C108,Data Retention Policy,Data Protection,0.72,P3,Formal policy for data retention and secure disposal,procedural,low
+C109,Secure File Deletion,Data Protection,0.75,P3,Cryptographic erasure of sensitive data,technical,low
+C110,Information Rights Management IRM,Data Protection,0.79,P3,Controlling what users can do with shared content,technical,medium
+C111,Data Inventory Discovery,Data Protection,0.77,P3,Automated discovery and cataloging of sensitive data,technical,medium
+C112,Database Firewall,Data Protection,0.83,P2,Blocking unauthorized or malicious database queries,technical,high
+C113,Key Management Service KMS,Data Protection,0.86,P2,Centralized cryptographic key lifecycle management,technical,enterprise
+C114,Secrets Management Vault,Data Protection,0.87,P1,Secure storage and dynamic provisioning of secrets,technical,medium
+C115,Cloud Encryption Gateway,Data Protection,0.84,P2,Encrypting data before it reaches cloud providers,technical,high
+C116,SIEM Platform,Security Monitoring,0.91,P1,Centralized security event correlation and alerting,technical,enterprise
+C117,Security Operations Center SOC,Security Monitoring,0.93,P1,24x7 human-led security monitoring and incident response,procedural,enterprise
+C118,Threat Intelligence Platform TIP,Security Monitoring,0.88,P1,Aggregation and operationalization of threat intelligence,technical,enterprise
+C119,Vulnerability Management,Security Monitoring,0.87,P1,Continuous vulnerability scanning and prioritization,technical,medium
+C120,Penetration Testing,Security Monitoring,0.85,P2,Authorized simulated attacks to discover weaknesses,procedural,high
+C121,Red Team Exercises,Security Monitoring,0.83,P2,Advanced adversary simulation testing detection,procedural,enterprise
+C122,Threat Hunting,Security Monitoring,0.87,P2,Proactive searching for hidden threats within environments,procedural,enterprise
+C123,Log Management Retention,Security Monitoring,0.81,P2,Centralized log collection with compliance-driven retention,technical,medium
+C124,Security Metrics Dashboards,Security Monitoring,0.72,P3,Measurable security performance indicators and reporting,procedural,low
+C125,Incident Response Platform IRP,Security Monitoring,0.88,P1,Orchestrated IR with automated playbooks and workflows,technical,enterprise
+C126,SOAR Platform,Security Monitoring,0.89,P1,Security Orchestration Automation and Response,technical,enterprise
+C127,Attack Surface Management ASM,Security Monitoring,0.84,P2,Continuous discovery of internet-facing attack surface,technical,enterprise
+C128,Digital Risk Protection DRP,Security Monitoring,0.82,P2,Monitoring dark web and external for brand threats,technical,enterprise
+C129,Breach and Attack Simulation BAS,Security Monitoring,0.83,P2,Continuous automated adversary simulation testing,technical,enterprise
+C130,Purple Team Operations,Security Monitoring,0.81,P2,Combined red/blue team operations improving detection,procedural,high
+C131,Threat Intelligence Feeds,Security Monitoring,0.82,P2,Consuming external threat feeds for IOC enrichment,technical,medium
+C132,Dark Web Monitoring,Security Monitoring,0.78,P3,Monitoring dark web for credential and data leaks,technical,enterprise
+C133,File Integrity Monitoring FIM,Security Monitoring,0.81,P2,Detecting unauthorized changes to critical files,technical,medium
+C134,Endpoint Telemetry Collection,Security Monitoring,0.83,P2,Rich endpoint data collection for threat detection,technical,medium
+C135,Network Flow Analysis,Security Monitoring,0.81,P2,Analyzing NetFlow/IPFIX for behavioral anomalies,technical,medium
+C136,Cloud Security Monitoring,Security Monitoring,0.84,P2,Real-time visibility into cloud workload security,technical,medium
+C137,Application Performance Monitoring,Security Monitoring,0.75,P3,Detecting anomalies in application behavior patterns,technical,medium
+C138,Container Runtime Monitoring,Security Monitoring,0.82,P2,Real-time security monitoring of running containers,technical,medium
+C139,Kubernetes Security Monitoring,Security Monitoring,0.81,P2,Security monitoring for Kubernetes cluster activity,technical,medium
+C140,Serverless Monitoring,Security Monitoring,0.78,P3,Security visibility into serverless function execution,technical,medium
+C141,Secure SDLC DevSecOps,Application Security,0.89,P1,Security integration throughout software development lifecycle,procedural,medium
+C142,Static Analysis SAST,Application Security,0.83,P2,Automated source code analysis for security vulnerabilities,technical,medium
+C143,Dynamic Analysis DAST,Application Security,0.82,P2,Runtime testing of running applications for vulnerabilities,technical,medium
+C144,Software Composition Analysis SCA,Application Security,0.85,P2,Identification of vulnerable open source components,technical,medium
+C145,API Security Gateway,Application Security,0.88,P1,Centralized API management with comprehensive security,technical,enterprise
+C146,Container Security Platform,Application Security,0.86,P2,Image scanning and runtime protection for containers,technical,medium
+C147,Runtime App Self-Protection RASP,Application Security,0.84,P2,In-application security detection and blocking at runtime,technical,medium
+C148,Interactive Analysis IAST,Application Security,0.82,P2,Instrumentation-based testing finding vulnerabilities,technical,medium
+C149,Code Review Security,Application Security,0.8,P2,Manual and automated peer review for security defects,procedural,low
+C150,Secure Coding Standards,Application Security,0.78,P3,Enforced coding guidelines preventing common vulnerabilities,procedural,low
+C151,Web Application Scanning,Application Security,0.83,P2,Automated scanning of web apps for OWASP top 10,technical,medium
+C152,API Fuzzing Testing,Application Security,0.8,P2,Fuzzing API endpoints to discover undocumented behaviors,technical,medium
+C153,Dependency Scanning,Application Security,0.83,P2,Scanning all dependencies for known vulnerabilities,technical,low
+C154,Container Image Scanning,Application Security,0.82,P2,Scanning container images before deployment,technical,medium
+C155,Infrastructure as Code Security,Application Security,0.85,P2,Security scanning of IaC templates before deployment,technical,medium
+C156,Secrets Scanning,Application Security,0.82,P2,Detecting API keys credentials committed to repos,technical,low
+C157,Software Bill of Materials SBOM,Application Security,0.79,P3,Comprehensive inventory of software components and deps,procedural,low
+C158,Application Threat Modeling,Application Security,0.81,P2,Systematic identification of application security threats,procedural,low
+C159,Security Architecture Review,Application Security,0.8,P2,Expert review of system design for security weaknesses,procedural,high
+C160,Bug Bounty Program,Application Security,0.79,P3,External researchers discovering vulnerabilities for reward,procedural,high
+C161,Cloud Security Posture Mgmt CSPM,Cloud Security,0.91,P1,Continuous monitoring of cloud configuration compliance,technical,enterprise
+C162,Cloud Workload Protection CWPP,Cloud Security,0.87,P1,Runtime protection for cloud workloads across environments,technical,enterprise
+C163,Cloud IAM Least Privilege,Cloud Security,0.9,P1,Granular cloud identity management with least privilege,technical,medium
+C164,Cloud Audit Logging,Cloud Security,0.85,P2,Comprehensive logging of all cloud API calls and activities,technical,low
+C165,Cloud Native Security Platform CNSP,Cloud Security,0.88,P1,Unified security for cloud-native applications,technical,enterprise
+C166,Serverless Security Controls,Cloud Security,0.83,P2,Security controls for serverless function architectures,technical,medium
+C167,Kubernetes Security Hardening,Cloud Security,0.85,P2,CIS benchmark hardening of Kubernetes clusters,technical,medium
+C168,Service Mesh Security,Cloud Security,0.83,P2,Security controls within microservice communication mesh,technical,enterprise
+C169,Cloud Encryption Controls,Cloud Security,0.88,P1,Customer-managed encryption for cloud workloads,technical,medium
+C170,Cloud Network Security Groups,Cloud Security,0.84,P2,Security groups VPC policies for cloud network control,technical,medium
+C171,Cloud Configuration Scanning,Cloud Security,0.83,P2,Automated scanning for misconfigured cloud resources,technical,medium
+C172,Cloud Identity Federation,Cloud Security,0.82,P2,Federated identity management across cloud providers,technical,medium
+C173,Cloud Backup and Recovery,Cloud Security,0.87,P1,Automated cloud backup with ransomware protection,technical,medium
+C174,Multi-Cloud Security Framework,Cloud Security,0.82,P2,Unified security policies across multiple cloud providers,procedural,enterprise
+C175,Cloud Security Architecture,Cloud Security,0.83,P2,Well-architected secure cloud deployment design,procedural,enterprise
+C176,Container Orchestration Security,Cloud Security,0.83,P2,Security policies for container orchestration platforms,technical,enterprise
+C177,Cloud Threat Detection,Cloud Security,0.85,P2,ML-based detection of cloud-specific attack patterns,technical,enterprise
+C178,Cloud DDoS Protection,Cloud Security,0.88,P1,Cloud-native DDoS mitigation and absorption,technical,enterprise
+C179,Cloud WAF,Cloud Security,0.84,P1,Web application firewall for cloud-hosted workloads,technical,medium
+C180,Immutable Infrastructure,Cloud Security,0.81,P2,Replacing rather than patching to reduce attack surface,technical,medium
+C181,Security Awareness Training,Governance,0.84,P1,Regular employee security education and behavioral training,procedural,low
+C182,Phishing Simulation Program,Governance,0.82,P2,Regular simulated phishing campaigns testing readiness,procedural,low
+C183,Vendor Risk Management VRM,Governance,0.83,P1,Continuous assessment of third-party vendor security posture,procedural,medium
+C184,Supply Chain Security Assessment,Governance,0.85,P1,Security evaluation of software and hardware supply chain,procedural,medium
+C185,Physical Security Controls,Governance,0.88,P1,Access controls CCTV guards for physical facility security,physical,high
+C186,Security Policy Framework,Governance,0.77,P2,Comprehensive documented security policies and standards,procedural,low
+C187,Risk Assessment Program,Governance,0.8,P2,Systematic identification and evaluation of security risks,procedural,low
+C188,Compliance Management GRC,Governance,0.78,P2,ISO 27001 NIST SOC2 compliance program management,procedural,medium
+C189,Business Continuity Planning BCP,Governance,0.82,P2,Recovery plans ensuring operational resilience post-incident,procedural,medium
+C190,Third-Party Audit Program,Governance,0.8,P2,External security audits of vendors and partners,procedural,high
+C191,Security Champions Program,Governance,0.78,P3,Embedded security advocates within development teams,procedural,low
+C192,Tabletop Exercises,Governance,0.75,P3,Simulated incident response exercises for teams,procedural,low
+C193,Cyber Insurance,Governance,0.72,P3,Financial coverage for cybersecurity incidents,procedural,high
+C194,Board Level Security Reporting,Governance,0.73,P3,Executive and board-level security metrics reporting,procedural,low
+C195,Security SLAs for Vendors,Governance,0.76,P3,Contractual security requirements for all vendors,procedural,low
+C196,Insider Threat Program,Governance,0.82,P2,Dedicated program detecting and preventing insider threats,procedural,medium
+C197,Data Privacy Program,Governance,0.77,P3,Comprehensive privacy governance and compliance program,procedural,medium
+C198,Responsible Disclosure Policy,Governance,0.73,P3,Formal process for external vulnerability reporting,procedural,low
+C199,Incident Response Plan,Governance,0.84,P1,Documented IR plan with roles responsibilities and steps,procedural,low
+C200,Crisis Communication Plan,Governance,0.72,P3,Stakeholder communication plan for security incidents,procedural,low
+C201,Software Signing Verification,Supply Chain,0.85,P1,Verifying cryptographic signatures on all software,technical,medium
+C202,Build Pipeline Security,Supply Chain,0.86,P1,Securing CI/CD pipelines against injection attacks,technical,medium
+C203,Artifact Repository Security,Supply Chain,0.83,P2,Securing package registries and artifact repositories,technical,medium
+C204,Dependency Management,Supply Chain,0.82,P2,Strict control of approved software dependencies,technical,low
+C205,Supplier Security Assessments,Supply Chain,0.81,P2,Security audits of software and hardware suppliers,procedural,medium
+C206,Secure Development Environment,Supply Chain,0.8,P2,Hardened developer workstations and build environments,technical,medium
+C207,SBOM Management,Supply Chain,0.79,P3,Maintaining and monitoring software bill of materials,technical,medium
+C208,Open Source Governance,Supply Chain,0.8,P2,Policy and process for approved open source usage,procedural,low
+C209,Vendor Code Review,Supply Chain,0.78,P3,Security review of code delivered by third parties,procedural,high
+C210,Hardware Supply Chain Controls,Supply Chain,0.79,P2,Verifying hardware integrity from manufacturer to rack,physical,high
+C211,AI-Powered Threat Detection,Advanced Security,0.9,P1,Machine learning detection of novel attack patterns,technical,enterprise
+C212,Autonomous Security Response,Advanced Security,0.85,P2,AI-driven automated containment and response actions,technical,enterprise
+C213,Deception Technology,Advanced Security,0.83,P2,Network-wide deception grid with tripwires and decoys,technical,enterprise
+C214,Moving Target Defense,Advanced Security,0.81,P2,Continuously changing attack surface to defeat attackers,technical,enterprise
+C215,Quantum-Resistant Cryptography,Advanced Security,0.82,P2,Post-quantum cryptographic algorithms for future-proofing,technical,enterprise
+C216,Homomorphic Encryption,Advanced Security,0.77,P3,Computing on encrypted data without decryption,technical,enterprise
+C217,Confidential Computing TEE,Advanced Security,0.81,P2,Hardware-isolated secure execution environments,technical,enterprise
+C218,Threat Simulation Platform,Advanced Security,0.8,P2,Continuous automated adversary emulation testing,technical,enterprise
+C219,Security Data Fabric,Advanced Security,0.79,P3,Unified security data layer for analytics and AI,technical,enterprise
+C220,Microsegmentation Platform,Advanced Security,0.87,P1,Identity-based microsegmentation for zero trust,technical,enterprise
+C221,Network Detection Response NDR,Advanced Security,0.86,P1,AI-powered network threat detection and response,technical,enterprise
+C222,Identity-Based Segmentation,Advanced Security,0.84,P2,Segmentation based on identity not network location,technical,enterprise
+C223,Security Graph Analytics,Advanced Security,0.8,P2,Graph-based analysis of security event relationships,technical,enterprise
+C224,Behavioral Biometrics,Advanced Security,0.81,P2,Continuous authentication via behavioral patterns,technical,enterprise
+C225,Digital Twin Security,Advanced Security,0.76,P3,Security testing on digital twins of production systems,technical,enterprise
+C226,OT Security Monitoring,OT/ICS Security,0.85,P1,Passive monitoring of operational technology networks,technical,enterprise
+C227,ICS SCADA Security,OT/ICS Security,0.86,P1,Specialized security for industrial control systems,technical,enterprise
+C228,OT Network Segmentation,OT/ICS Security,0.84,P2,Air-gap and segmentation between IT and OT networks,technical,high
+C229,PLC Firmware Integrity,OT/ICS Security,0.82,P2,Verifying PLC firmware against known good baselines,technical,medium
+C230,Industrial DMZ,OT/ICS Security,0.83,P2,Demilitarized zone between corporate and OT networks,technical,high
+C231,Safety System Protection,OT/ICS Security,0.84,P1,Protecting safety instrumented systems from attacks,technical,enterprise
+C232,OT Asset Inventory,OT/ICS Security,0.79,P3,Complete inventory of all operational technology assets,technical,medium
+C233,Industrial Protocol Security,OT/ICS Security,0.8,P2,Security controls for Modbus DNP3 OPC-UA protocols,technical,high
+C234,OT Incident Response,OT/ICS Security,0.81,P2,Specialized incident response for OT environments,procedural,high
+C235,Control System Patch Management,OT/ICS Security,0.78,P3,Controlled patching process for OT/ICS systems,technical,medium
+C236,IoT Security Management,IoT Security,0.82,P2,Security management platform for IoT device fleets,technical,enterprise
+C237,IoT Device Authentication,IoT Security,0.83,P2,Strong authentication for IoT device communications,technical,medium
+C238,IoT Network Isolation,IoT Security,0.81,P2,Segregating IoT devices from corporate networks,technical,medium
+C239,IoT Firmware Security,IoT Security,0.79,P3,Securing and validating IoT device firmware updates,technical,medium
+C240,IoT Traffic Monitoring,IoT Security,0.8,P2,Monitoring IoT device network behavior for anomalies,technical,medium
+C241,SOAR Use Case Development,Security Automation,0.82,P2,Building automated playbooks for common security scenarios,technical,enterprise
+C242,Automated Threat Containment,Security Automation,0.84,P2,Automatic isolation of compromised systems,technical,enterprise
+C243,Security API Integration,Security Automation,0.79,P3,Integrating security tools via APIs for orchestration,technical,medium
+C244,Automated Compliance Checking,Security Automation,0.77,P3,Continuous automated compliance validation,technical,enterprise
+C245,Playbook Automation,Security Automation,0.8,P2,Automating repetitive security operations tasks,technical,enterprise
+C246,ZTNA Implementation,Zero Trust,0.88,P1,Zero Trust Network Access replacing legacy VPN,technical,enterprise
+C247,Continuous Authorization,Zero Trust,0.83,P2,Real-time authorization decisions based on risk score,technical,enterprise
+C248,Device Trust Verification,Zero Trust,0.82,P2,Verifying device health before granting network access,technical,enterprise
+C249,Micro-Perimeter Security,Zero Trust,0.84,P2,Granular perimeters around each protected resource,technical,enterprise
+C250,Policy Decision Point Engine,Zero Trust,0.8,P2,Centralized policy engine for access decisions,technical,enterprise
+C251,Threat Intel Sharing ISAC,Collaboration,0.77,P3,Participating in ISAC and threat intel sharing communities,procedural,low
+C252,Security Community Participation,Collaboration,0.71,P4,Engaging with security research and disclosure communities,procedural,low
+C253,Law Enforcement Coordination,Collaboration,0.73,P3,Building relationships with FBI CISA for incident response,procedural,low
+C254,International Security Cooperation,Collaboration,0.7,P4,Cross-border cooperation on cybercrime investigations,procedural,low
+C255,CERT Coordination,Collaboration,0.74,P3,Formal coordination with national CERT organizations,procedural,low
+C256,Penetration Testing CREST,Compliance Testing,0.83,P2,CREST-certified penetration testing engagements,procedural,high
+C257,ISO 27001 Implementation,Compliance Testing,0.78,P3,ISO 27001 ISMS implementation and certification,procedural,high
+C258,SOC 2 Type II Audit,Compliance Testing,0.77,P3,SOC 2 Type II certification for cloud services,procedural,high
+C259,PCI DSS Compliance,Compliance Testing,0.79,P2,Payment card industry data security standard controls,procedural,medium
+C260,HIPAA Security Controls,Compliance Testing,0.78,P3,Healthcare data security and privacy controls,procedural,medium
+C261,Cyber Risk Quantification FAIR,Risk Management,0.78,P3,Financial quantification of cyber risks using FAIR model,procedural,medium
+C262,Residual Risk Acceptance,Risk Management,0.7,P4,Formal acceptance process for residual security risks,procedural,low
+C263,Risk Register Management,Risk Management,0.72,P3,Maintaining and updating cybersecurity risk register,procedural,low
+C264,Third-Party Risk Scoring,Risk Management,0.77,P3,Automated security rating of third-party vendors,technical,medium
+C265,Cyber Threat Intelligence CTI,Risk Management,0.82,P2,Strategic tactical and operational threat intelligence,technical,enterprise
+C266,Security by Design Training,Workforce,0.76,P3,Training developers in security-by-design principles,procedural,low
+C267,Executive Security Briefings,Workforce,0.72,P4,Regular security briefings for senior leadership,procedural,low
+C268,Security Culture Program,Workforce,0.74,P3,Building organizational security culture and mindset,procedural,low
+C269,Role-Based Security Training,Workforce,0.76,P3,Security training tailored to specific job functions,procedural,low
+C270,Phishing Resistance Training,Workforce,0.78,P3,Advanced phishing simulation and resilience training,procedural,low
+C271,DAST API Testing,Application Security,0.81,P2,Dynamic security testing specifically for API endpoints,technical,medium
+C272,GraphQL Security Testing,Application Security,0.78,P3,Security testing of GraphQL endpoints and schemas,technical,medium
+C273,OAuth OIDC Security Review,Application Security,0.8,P2,Security review of OAuth 2.0 and OIDC implementations,technical,medium
+C274,JWT Security Controls,Application Security,0.78,P3,Secure JWT generation validation and storage controls,technical,low
+C275,Content Security Policy CSP,Application Security,0.79,P3,HTTP security headers preventing XSS and injection,technical,low
+C276,Subresource Integrity SRI,Application Security,0.75,P3,Integrity checking for CDN-hosted scripts,technical,low
+C277,CORS Policy Hardening,Application Security,0.78,P3,Restricting cross-origin resource sharing policies,technical,low
+C278,HTTP Security Headers,Application Security,0.77,P3,HSTS CSP X-Frame-Options and security headers,technical,low
+C279,Rate Limiting API Throttling,Application Security,0.81,P2,Request rate limiting preventing abuse and DoS attacks,technical,low
+C280,Bot Management,Application Security,0.8,P2,Detecting and blocking automated bot traffic,technical,high
+C281,ML Anomaly Detection,Security Monitoring,0.87,P1,Machine learning models detecting behavioral anomalies,technical,enterprise
+C282,Graph-Based Threat Detection,Security Monitoring,0.82,P2,Detecting complex attack patterns via graph analysis,technical,enterprise
+C283,Federated Security Operations,Security Monitoring,0.79,P3,Distributed SOC model with regional security teams,procedural,enterprise
+C284,Managed Detection Response MDR,Security Monitoring,0.86,P1,Outsourced 24x7 detection and response service,procedural,enterprise
+C285,Cyber Threat Hunting Platform,Security Monitoring,0.83,P2,Tooling for proactive threat hunter investigations,technical,enterprise
+C286,GenAI Security Controls,Advanced Security,0.79,P2,Security controls for generative AI system deployments,technical,medium
+C287,LLM Security Testing,Advanced Security,0.76,P3,Testing LLMs for prompt injection jailbreaks and leaks,technical,medium
+C288,AI Model Security,Advanced Security,0.78,P3,Protecting ML models from adversarial attacks,technical,high
+C289,AI Security Governance,Advanced Security,0.75,P3,Governance framework for secure AI deployment,procedural,medium
+C290,Synthetic Data for Training,Advanced Security,0.72,P4,Using synthetic data to prevent model data poisoning,technical,medium
+C291,Blockchain Security Audit,Blockchain Security,0.8,P2,Smart contract and blockchain security auditing,technical,high
+C292,Wallet Security Controls,Blockchain Security,0.79,P3,Multi-sig hardware wallets and key management,technical,medium
+C293,DeFi Protocol Monitoring,Blockchain Security,0.77,P3,Real-time monitoring of DeFi protocol anomalies,technical,enterprise
+C294,On-Chain Transaction Monitoring,Blockchain Security,0.76,P3,Automated flagging of suspicious blockchain transactions,technical,enterprise
+C295,Crypto Asset Management,Blockchain Security,0.77,P3,Secure custody and management of cryptographic assets,procedural,enterprise
+C296,Satellite Security Controls,Physical Security,0.78,P3,Security controls for satellite communication systems,technical,enterprise
+C297,Spectrum Monitoring,Physical Security,0.75,P4,Detecting unauthorized RF transmissions and jamming,technical,enterprise
+C298,TEMPEST Shielding,Physical Security,0.77,P3,Electromagnetic shielding against side-channel attacks,physical,enterprise
+C299,Secure Facility Design,Physical Security,0.79,P2,Security-by-design for data centers and facilities,physical,enterprise
+C300,Biometric Access Control,Physical Security,0.82,P2,Fingerprint iris facial recognition for facility access,physical,high
